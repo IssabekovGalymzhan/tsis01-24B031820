@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language on every main page,high,1
+FR-02,FR,,Visitor can read education and previous school information,high,1
+FR-03,FR,,Visitor can read favourite subjects and interests,medium,1
+FR-04,FR,,Visitor can read the current project and skills information,high,1
+FR-05,FR,,Visitor can read future plans,medium,1
+FR-06,FR,,Visitor can open the public GitHub contact link,medium,2
+FR-07,FR,,Visitor can navigate to each main section from the navigation,high,1
+FR-08,FR,,Visitor can read a short privacy statement,high,2
+NFR-01,NFR,,The page is responsive at desktop and mobile widths,high,2
+NFR-02,NFR,,Essential content is available in Kazakh Russian and English,high,1
+NFR-03,NFR,,The page uses semantic accessible navigation and visible focus states,high,2
+NFR-04,NFR,,The public site uses HTTPS and contains no insecure external assets,high,2
+NFR-05,NFR,,The static page loads without a backend or unnecessary packages,medium,1
+NFR-06,NFR,,The code is maintainable through a shared translation dictionary,medium,1
+US-01,US,FR-01,"As a visitor I want to switch languages so that I can read the site in my preferred language",high,1
+AC-01,AC,US-01,"Given the home page, When I select kk, ru or en, Then the visible essential text changes and html lang matches the selection",high,1
+US-02,US,FR-02,"As a visitor I want to see education so that I understand the student's background",high,1
+AC-02,AC,US-02,"Given the education section, When I open it, Then KBTU, Information Systems and both previous schools are visible",high,1
+US-03,US,FR-03,"As a visitor I want to see interests so that I can understand the student's personality",medium,1
+AC-03,AC,US-03,"Given the subjects and interests sections, When I read them, Then History of Kazakhstan, World History, PC gaming and news are present",medium,1
+US-04,US,FR-04,"As a visitor I want to see a project so that I can assess current practical work",high,2
+AC-04,AC,US-04,"Given the projects section, When I open it, Then the personal website project and its technologies are visible",high,2
+US-05,US,FR-07,"As a visitor I want simple navigation so that I can reach every section",high,1
+AC-05,AC,US-05,"Given the main navigation, When I select a link, Then the matching section is reached without a broken anchor",high,1
+US-06,US,FR-08,"As a visitor I want a privacy statement so that I know what personal data is published",high,2
+AC-06,AC,US-06,"Given the contact section, When I read the privacy note, Then it states that private identifiers, grades, documents and private photos are not published",high,2

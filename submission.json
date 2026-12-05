@@ -1,0 +1,19 @@
+{
+  "student_id": "24B031820",
+  "full_name": "Issabekov Galymzhan",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://",
+  "repo_url": "https://github.com/IssabekovGalymzhan/tsis01-24B031820",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT Codex",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Public InfinityFree deployment and final manual user testing are pending."
+  ]
+}

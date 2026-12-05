@@ -1,0 +1,13 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,"Inspect language buttons and dictionary","kk ru en controls exist","Static source check passed; browser switch test pending",PASS,2026-12-05,src/index.html;src/script.js,
+T-02,AC-01,language,"Select each language button in a browser","Visible text and html lang change","Browser execution pending",PENDING,2026-12-05,docs/evidence/t02.png,
+T-03,AC-02,content,"Open education section","KBTU, Information Systems and both schools are visible","Static source check passed",PASS,2026-12-05,src/index.html,
+T-04,AC-03,content,"Open subjects and interests sections","Required subjects and interests are visible","Static source check passed",PASS,2026-12-05,src/index.html,
+T-05,AC-04,content,"Open projects section","Personal website project and technologies are visible","Static source check passed",PASS,2026-12-05,src/index.html,
+T-06,AC-05,navigation,"Click each primary navigation link","Each link reaches a matching section","Browser execution pending",PENDING,2026-12-05,docs/evidence/t06.png,
+T-07,AC-06,privacy,"Read the contact privacy note","Privacy boundaries are stated","Static source check passed",PASS,2026-12-05,docs/02_content_privacy.md,
+T-08,,metadata,"Inspect charset viewport title and external URLs","UTF-8, viewport, meaningful title and HTTPS URLs","Static source check passed",PASS,2026-12-05,src/index.html;src/script.js,
+T-09,,responsive,"Open at 375 px width","No horizontal scrolling and menu remains usable","Browser execution pending",PENDING,2026-12-05,docs/evidence/t09.png,
+T-10,,accessibility,"Navigate with keyboard","Skip link, focus states and menu controls are usable","Browser execution pending",PENDING,2026-12-05,docs/evidence/t10.png,
+T-11,,hosting,"Open deployed URL over HTTPS","Hosted page opens without insecure assets","InfinityFree upload pending",PENDING,2026-12-05,docs/evidence/t11.png,
+T-12,,manual,"Ask another person to use the site","Tester can find education, switch language and open GitHub","Manual user test pending",PENDING,2026-12-05,docs/evidence/t12.png,

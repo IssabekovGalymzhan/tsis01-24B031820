@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle "Galymzhan personal website" {
+  usecase "Read introduction" as UC1
+  usecase "View education" as UC2
+  usecase "Switch language" as UC3
+  usecase "Browse projects" as UC4
+  usecase "Read privacy note" as UC5
+  usecase "Open GitHub" as UC6
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+@enduml
