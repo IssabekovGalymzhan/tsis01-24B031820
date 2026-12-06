@@ -1,5 +1,9 @@
 const translations = {
   en: {
+    coursesDoneTitle: "Courses I have studied (spring 2026)", coursesNowTitle: "Courses I am studying now (autumn 2026)",
+    c1: "Web Development", c2: "Object-Oriented Programming and Design", c3: "IT Infrastructure and Computer Networks", c4: "Blockchain Technologies and Applications", c5: "Professional Kazakh Language", c6: "Fundamentals of Information Systems", c7: "Fundamentals of Cybersecurity", c8: "Enterprise IT Architecture", c9: "Software Development Tools", c10: "Business Fundamentals for Information Systems", c11: "Global Issues of the 21st Century",
+    project3Title: "Online grocery store", project3Text: "A team web application for an online grocery store built with Angular and Django REST Framework. My part: styling the login and cart pages and translating their text into English.",
+    teamProject: "Team project", tagTeam: "Team project", project2Text: "An information system for managing loan applications and repayments, created as a team project for the course Basics of Information Systems. My role: testing, analytics and integration.",
     pageTitle: "Galymzhan Issabekov | Information Systems student at KBTU",
     metaDescription: "Personal website of Galymzhan Issabekov, an Information Systems student at KBTU.",
     skip: "Skip to main content", menuLabel: "Open menu", navLabel: "Main menu", languageLabel: "Choose language",
@@ -29,6 +33,10 @@ const translations = {
     privacyLabel: "Privacy:", privacyText: "This website contains only information that is safe to make public. No personal data, grades, documents or private photos are published."
   },
   ru: {
+    coursesDoneTitle: "Изученные курсы (весна 2026)", coursesNowTitle: "Изучаю сейчас (осень 2026)",
+    c1: "Web-разработка", c2: "Объектно-ориентированное программирование и дизайн", c3: "ИТ-инфраструктура и компьютерные сети", c4: "Технологии блокчейн и приложения", c5: "Профессиональный казахский язык", c6: "Основы информационных систем", c7: "Основы кибербезопасности", c8: "ИТ-архитектура предприятия", c9: "Инструментальные средства разработки программного обеспечения", c10: "Основы бизнеса для информационных систем", c11: "Глобальные проблемы XXI века",
+    project3Title: "Интернет-магазин продуктов", project3Text: "Командное веб-приложение интернет-магазина продуктов на Angular и Django REST Framework. Моя часть: оформление страниц входа и корзины и перевод их текста на английский.",
+    teamProject: "Командный проект", tagTeam: "Командный проект", project2Text: "Информационная система для работы с заявками на кредит и платежами по ним, созданная командой в рамках курса Basics of Information Systems. Моя роль: тестирование, аналитика и интеграция.",
     pageTitle: "Галымжан Иссабеков | Студент Information Systems, KBTU",
     metaDescription: "Персональный сайт Галымжана Иссабекова, студента специальности Information Systems в KBTU.",
     skip: "Перейти к основному содержимому", menuLabel: "Открыть меню", navLabel: "Главное меню", languageLabel: "Выбор языка",
@@ -58,6 +66,10 @@ const translations = {
     privacyLabel: "Конфиденциальность:", privacyText: "На сайте размещена только информация, которую безопасно публиковать. Личные данные, оценки, документы и частные фотографии не публикуются."
   },
   kk: {
+    coursesDoneTitle: "Оқыған пәндерім (2026 көктемі)", coursesNowTitle: "Қазір оқитын пәндерім (2026 күзі)",
+    c1: "Веб-әзірлеу", c2: "Объектіге бағытталған бағдарламалау және дизайн", c3: "ІТ инфрақұрылымы және компьютерлік желілер", c4: "Блокчейн технологиялары және қолданбалары", c5: "Кәсіби қазақ тілі", c6: "Ақпараттық жүйелер негіздері", c7: "Киберқауіпсіздік негіздері", c8: "Кәсіпорынның ІТ-архитектурасы", c9: "Бағдарламалық жасақтаманы әзірлеу құралдары", c10: "Ақпараттық жүйелерге арналған бизнес негіздері", c11: "XXI ғасырдың жаһандық мәселелері",
+    project3Title: "Азық-түлік интернет-дүкені", project3Text: "Angular және Django REST Framework негізінде жасалған азық-түлік интернет-дүкенінің командалық веб-қосымшасы. Менің үлесім: кіру және себет беттерінің дизайны мен олардың мәтінін ағылшын тіліне аудару.",
+    teamProject: "Командалық жоба", tagTeam: "Командалық жоба", project2Text: "Несие өтінімдері мен төлемдерді басқаруға арналған ақпараттық жүйе. Basics of Information Systems курсы аясында командамен жасалды. Менің рөлім: тестілеу, талдау және интеграция.",
     pageTitle: "Галымжан Иссабеков | KBTU, Information Systems студенті",
     metaDescription: "KBTU-дың Information Systems мамандығының студенті Галымжан Иссабековтің жеке веб-сайты.",
     skip: "Негізгі мазмұнға өту", menuLabel: "Мәзірді ашу", navLabel: "Негізгі мәзір", languageLabel: "Тілді таңдау",
