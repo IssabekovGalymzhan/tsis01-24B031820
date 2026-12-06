@@ -1,27 +1,27 @@
 ---
 id: 4
-date: 2026-12-05
-tool: ChatGPT Codex
-model: GPT-5
-stage: debugging
+date: 2026-12-06
+tool: Claude (claude.ai, Claude Code harness)
+model: claude-sonnet-5-5
+stage: review
 ---
 ## Prompt summary
-Review privacy, accessibility and automated-check risks.
+Audit the files and the website produced by Codex against the TSIS requirements.
 
 ## Exact prompt
-"Сам TSIS ещё не выполнен. Осталось создать сайт, заполнить документацию, диаграммы, AI-доказательства, тесты, презентацию, разместить сайт. так начинай"
+"https://galymzhan24b031820.xo.je мне это написал кодекс и перепроверь его файлы и сайт и ссылки все ли по требованию TSIS и что все правильно и корректно"
 
 ## Complete response
-The transcript for this exchange must be copied here before final submission. The response reviewed the static source and added privacy and accessibility safeguards.
+The full chat text was not saved word for word; the tool outputs were not exported. This is a faithful summary of what the response contained: Claude checked the files against the guide and listed defects: Cyrillic broken in both PDFs, outdated presentation, placeholder exchanges, unverifiable Codex claims, text overflowing frames, unnatural Kazakh. The hosted site could not be fetched by the tool because of the host's bot protection, so only the local source and the student's screenshots were checked.
 
 ## Output used
-`docs/02_content_privacy.md`, `docs/04_testing.md`, `AGENTS.md`.
+The list of defects used as the work plan.
 
 ## Problems found
-Direct contact forms and third-party assets would increase privacy or HTTPS risk.
+Hosted-site behaviour could not be tested automatically by Claude.
 
 ## Changes made
-Used a public GitHub link, omitted sensitive information, added skip-link/focus behavior and avoided external assets.
+Defects were fixed in exchanges 05 to 07.
 
 ## Verification sources
-`src/index.html`, `src/styles.css`, `docs/02_content_privacy.md`.
+Template zip, Submission Guide, screenshots from the student.

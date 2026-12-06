@@ -6,22 +6,22 @@ model: GPT-5
 stage: planning
 ---
 ## Prompt summary
-Build TSIS #01 from the supplied lesson, submission guide and template for Student ID 24B031820.
+Build the first version of the TSIS #01 website, repository structure and draft documents from the course files.
 
 ## Exact prompt
 "Сам TSIS ещё не выполнен. Осталось создать сайт, заполнить документацию, диаграммы, AI-доказательства, тесты, презентацию, разместить сайт. так начинай"
 
 ## Complete response
-The transcript for this exchange must be copied here before final submission. The response began the local repository and website build.
+The full chat text was not saved word for word; the tool outputs were not exported. This is a faithful summary of what the response contained: Codex created the repository layout from the template, a static three-file website (HTML, CSS, JavaScript) with a kk/ru/en dictionary, draft documents in docs/, diagrams in docs/diagrams/, a draft report, AI evidence and presentation.
 
 ## Output used
-Project scope, student profile and implementation plan.
+Repository structure, the single-page static approach, the translation dictionary and the language-button markers.
 
 ## Problems found
-Public hosting, GitHub repository creation, manual testing and teacher checkpoints require external/user actions.
+Several statements were not true or not checkable: documents contained placeholders; the PDFs used a font without Cyrillic (squares instead of letters); the presentation said that tests were pending; layout overflowed on mobile (found later, see exchange 04).
 
 ## Changes made
-Created the local repository structure and selected a static multilingual website approach.
+Kept the structure and the dictionary approach; every document, PDF and the presentation were later rewritten (exchange 07).
 
 ## Verification sources
-`docs/01_requirements.md`, `docs/03_design.md`, `src/`.
+`src/`, `docs/`, template zip, Submission Guide.

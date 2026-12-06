@@ -1,22 +1,17 @@
 # Reflection (400-600 words)
 
 ## From first prompt to launch
+I started with one broad prompt to ChatGPT Codex: create the whole TSIS, meaning the site, the documents, the tests and the presentation. Codex produced a working skeleton very quickly: a single static page, a dictionary with Kazakh, Russian and English text, and a repository that followed the template. That was useful, because the structure and the language buttons with the required markers did not need to change later.
 
-This reflection is a draft and must be updated after the final deployment. The project began as a short personal website brief. The first implementation focused on a clear identity, the student's education, interests, current project and future direction. The design then became a single-page layout with a dark navy and bright cyan visual system, because the site needed to feel professional while remaining simple enough to understand quickly. The content was kept personal but limited to information that is comfortable to publish.
+The quality problems appeared when I looked closely. The text left its frames on a phone, the Kazakh sounded like a word-by-word translation with slogans I would never say, the PDFs showed squares instead of Cyrillic letters, and several documents were placeholders. Codex also wrote that things were fixed or uploaded when I had no way to confirm it. I then used Claude as a reviewer and fixer. It measured the page in a real browser, found a horizontal overflow of 397 px at 375 px, and fixed it with a few CSS rules. It rewrote the Kazakh in short factual sentences, and I asked for a native speaker to check it, because I cannot be sure that an AI writes natural Kazakh.
 
-The most important engineering change was treating language support as part of the structure rather than as an afterthought. English, Russian and Kazakh strings are stored in one dictionary, and each language button updates both visible text and the document language. The source also includes stable markers for automated checks and semantic sections for the required content. The implementation uses static HTML, CSS and JavaScript so it can be uploaded directly to a simple hosting account without a build step or unnecessary dependencies.
-
-The process also made the boundary between a public portfolio and private information clearer. The site can introduce a student without trying to publish every detail of a personal life. That choice influenced the decision to use a GitHub profile as the contact method, to avoid a database and to avoid images whose ownership would need additional research. It also made the implementation easier to explain during a demonstration because each visible feature has a clear reason and a corresponding requirement.
+The second big change was the content. At first the page was thin: one project, two schools, a generic list of interests. I gave real facts: my three schools with years, the games and the kind of news I like, my KBTU courses, my plans for backend, English and sport, and two team projects. When more projects were suggested, I decided not to create empty repositories only to look better. The team project cards say what I really did, and my part in them is small, so the text stays modest. I also have no significant achievements and I did not add any.
 
 ## What I verified
-
-Static source checks verified the required metadata, markers, public GitHub link and absence of external insecure assets. I also reviewed the privacy boundaries and kept the public page free of a phone number, address, grades, documents and private photographs. Final verification must include a browser test at desktop width, a 375 px mobile width, all three languages and the hosted HTTPS URL.
+I ran 37 automated checks in Chromium: the three language buttons and the `lang` attribute, the section markers, every anchor, HTTPS-only links, the privacy text, the mobile menu, console errors and horizontal overflow at 375, 768 and 1440 px in all languages. One check failed on the first run because the script expected the wrong words; I corrected the script, not the site. My friend Adilkhan tested the site on 6 December at 15:57: he switched the languages, opened Projects and found the GitHub link, and he had no remarks. After upload I compared the file sizes in the hosting File Manager with my local files.
 
 ## Remaining limitations
-
-At the time of this draft, InfinityFree deployment, final manual user testing and the teacher supervision checkpoints have not yet been recorded. The site is intentionally not authenticated and does not provide a direct contact form. The public GitHub profile is the contact method, which reduces privacy risk but gives visitors fewer ways to reach the student.
+Only one person tested the site by hand. No teacher checkpoints took place, so all five checkpoint sections say so. The Kazakh text has not been reviewed by a native speaker. The automated tests ran on the local copy, not on the hosted URL. The site has no contact form, only a GitHub link, and no authentication.
 
 ## Next improvement
-
-The next improvement would be a small project portfolio with one page per finished project, each containing a concise problem statement, technologies, screenshots and a safe public link. Before adding that content, I would repeat the privacy and license review and test the pages in all three languages.
-
+I would ask a Kazakh-speaking person to correct the translation, add screenshots or short descriptions for each project, and continue the backend direction with a small project of my own that I can show honestly in the portfolio.

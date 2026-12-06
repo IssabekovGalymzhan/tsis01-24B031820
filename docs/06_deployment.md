@@ -1,30 +1,27 @@
 # Deployment and launch
 
 ## Hosting platforms (all must use HTTPS)
-
-Planned host: InfinityFree free hosting and free subdomain. The final public URL is pending account setup and upload.
+InfinityFree free hosting with a free subdomain. Files from `src/` are uploaded to `htdocs` with the InfinityFree File Manager. GitHub hosts the public repository.
 
 ## Public URL
+https://galymzhan24b031820.xo.je
 
-`https://` - replace with the final InfinityFree HTTPS URL.
+(InfinityFree's bot protection may append `?i=1` to the address on the first visit; this is normal.)
 
 ## Release tag
-
-`v1.0` - create after final checks and push the exact SHA used in the Microsoft Forms response.
+`v1.0`, created after the last commit. The full 40-character SHA of the tagged commit is the one entered in the Microsoft Forms response (`git rev-parse v1.0`).
 
 ## Launch date
-
-Pending final upload.
+6 December 2026 (final upload of the three files `index.html`, `styles.css`, `script.js`).
 
 ## Screenshots
-
-Add screenshots of the deployed English, Russian and Kazakh pages plus the mobile layout to `docs/evidence/` after upload.
+`docs/evidence/` holds screenshots of the local render (`preview_*.png`: Kazakh desktop and 375 px, subjects, education, plans). `t12_*.png` are phone screenshots of the hosted site taken by the tester.
 
 ## Checks on hosted site
-
-After upload, check HTTPS, language switching, every navigation path, the GitHub link, section visibility and 375 px mobile layout.
+- The File Manager showed the same file sizes as the local files after upload.
+- The student opened the hosted site over HTTPS and on a phone and saw the page in the three languages.
+- The tester Adilkhan used the site on 6 December 2026 at 15:57 (T-12).
+- The automated script was run on the local copy of the same source, not on the hosted URL, because the sandbox cannot pass the host's bot protection.
 
 ## Hosting limitations
-
-The static site has no server-side database or authentication. InfinityFree configuration and the final subdomain are still pending.
-
+Free hosting: no backend, no database, and the first visit may show a bot-check redirect. The site has no authentication.

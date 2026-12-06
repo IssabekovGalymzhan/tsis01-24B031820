@@ -2,10 +2,10 @@
   "student_id": "24B031820",
   "full_name": "Issabekov Galymzhan",
   "group": "Tue, 16 - 19",
-  "site_url": "https://",
+  "site_url": "https://galymzhan24b031820.xo.je",
   "repo_url": "https://github.com/IssabekovGalymzhan/tsis01-24B031820",
   "release_tag": "v1.0",
-  "vibe_platform": "ChatGPT Codex",
+  "vibe_platform": "ChatGPT Codex and Claude",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -14,6 +14,9 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Public InfinityFree deployment and final manual user testing are pending."
+    "One manual tester (Adilkhan, 2026-12-06).",
+    "No teacher checkpoints took place.",
+    "Kazakh text has not been reviewed by a native speaker.",
+    "Automated tests ran on the local copy, not on the hosted URL."
   ]
 }

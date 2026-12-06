@@ -1,2 +1,3 @@
 Repository: https://github.com/IssabekovGalymzhan/tsis01-24B031820
-Vibe platform project: pending / ChatGPT Codex working source
+Vibe-coding platforms: ChatGPT Codex (first version) and Claude (review, fixes, content, documents)
+Vibe project link: not available (the chats are private; the exchanges are recorded in ai/exchange-01.md to ai/exchange-07.md)

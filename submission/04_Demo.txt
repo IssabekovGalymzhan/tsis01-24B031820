@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations: Public InfinityFree deployment, final manual testing and teacher checkpoints are pending.
+URL: https://galymzhan24b031820.xo.je
+Commit: tag v1.0 (the full SHA is entered in the Microsoft Forms response)
+Test credentials: not required (no login)
+Known limitations: one manual tester; no teacher checkpoints took place; Kazakh text not reviewed by a native speaker; automated tests ran on the local copy, not the hosted URL; no contact form.

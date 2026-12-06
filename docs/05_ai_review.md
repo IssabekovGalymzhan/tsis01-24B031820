@@ -1,17 +1,20 @@
 # AI workflow and agentic review
 
 ## Context given to the agent
-
-The agent received the assignment requirements, the repository template, the student's public profile data, privacy boundaries and the required language/testing markers.
+Codex received the assignment text, the course template and the student's profile. Claude received the Submission Guide, the template, the Codex output, screenshots of the live site and of the KBTU schedule, and facts typed by the student (schools, interests, plans, team projects).
 
 ## Review findings
 
-The table is a working record. The final submission must replace draft evidence with the actual final commit SHA and executed test IDs.
-
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 | Add language buttons with stable test IDs and update `<html lang>`. | accepted | Required by the automated checks and improves accessibility. | `src/index.html`, `src/script.js`, T-01/T-02 |
-| R-02 | Keep all translations in one dictionary. | accepted | Reduces drift between the three language versions. | `src/script.js`, T-02 |
-| R-03 | Use third-party images and web fonts for visual impact. | rejected | Adds copyright, availability and HTTPS risks without being necessary. | `LICENSES.md`, T-08 |
-| R-04 | Add a direct contact form. | corrected | Replaced with a public GitHub link to avoid collecting personal data. | `docs/02_content_privacy.md`, T-11 |
-| R-05 | Add client-side authentication. | rejected | Authentication is outside scope and a cosmetic login would receive no credit. | `docs/01_requirements.md` |
+| R-01 | Language buttons with `data-testid` and `html lang` update (Codex) | accepted | Required by the autograder, works in all 3 languages | `src/script.js`, T-01 |
+| R-02 | One translation dictionary (Codex) | accepted | Keeps kk/ru/en aligned | `src/script.js`, T-02 |
+| R-03 | No contact form, GitHub link instead (Codex) | accepted | No personal data collected | `docs/02_content_privacy.md`, T-08, T-11 |
+| R-04 | Codex layout and statement that overflow was fixed | corrected | Measured scrollWidth 397 px at 375 px; fixed with CSS rules and re-tested | `src/styles.css`, T-09, commit faf7923 |
+| R-05 | Literal Kazakh text and slogans (Codex) | corrected | Sounded unnatural and claimed more than the facts; rewritten in plain sentences | `src/script.js`, exchange 05 |
+| R-06 | Add Cyrillic-capable fonts to the PDFs and rebuild them from the Markdown and CSV sources (Claude) | accepted | Original PDFs showed squares | `submission/01_Report.pdf`, `submission/03_AI_Evidence.pdf` |
+| R-07 | Create extra public repositories (for example a history timeline) to lengthen the project list | rejected | Would be padding with work that was not done | `src/index.html` links only the three real projects |
+| R-08 | Codex claim that files were fixed and uploaded for the student | rejected | Could not be verified and Codex cannot upload to InfinityFree | exchange 03, file sizes checked in File Manager |
+
+## Where AI was wrong
+Codex wrote placeholders and unverifiable statements; both AIs can produce wording the student cannot check, especially Kazakh. I verified behaviour by running the browser checks and by reading the result myself.

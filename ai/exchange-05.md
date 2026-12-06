@@ -1,27 +1,27 @@
 ---
 id: 5
-date: 2026-12-05
-tool: ChatGPT Codex
-model: GPT-5
-stage: refactoring
+date: 2026-12-06
+tool: Claude (claude.ai, Claude Code harness)
+model: claude-sonnet-5-5
+stage: debugging
 ---
 ## Prompt summary
-Keep translations maintainable and remove unsupported content.
+Fix text overflowing its frames and replace unnatural Kazakh text.
 
 ## Exact prompt
-"что вводить в достижение проекты и навыки и планы и мои любимые предметы..."
+"почему тексты так вываливаются из рамок и замени корявые и неесственные тексты на казахском"
 
 ## Complete response
-The transcript for this exchange must be copied here before final submission. The response produced truthful profile copy and removed the phrase requested by the student.
+The full chat text was not saved word for word; the tool outputs were not exported. This is a faithful summary of what the response contained: Claude measured the layout in Chromium (scrollWidth 397 px at 375 px), added overflow-wrap, hyphens, min-width:0 for grid children, clamp() font sizes and a max-width rule, and rewrote the Kazakh dictionary in short, factual sentences.
 
 ## Output used
-Translation copy in `src/script.js` and profile text in the project documentation.
+CSS fixes in `src/styles.css` and the new translations in `src/script.js`.
 
 ## Problems found
-The student did not provide additional projects or achievements, so the copy stays limited to confirmed facts and the current website.
+Claude is not a native Kazakh speaker; a native speaker should still read the Kazakh text. The student pushed the result in commit faf7923.
 
 ## Changes made
-Replaced generic wording with the student's subjects, interests, current project and future direction.
+Re-measured: no horizontal overflow at 375, 768 and 1440 px in kk, ru and en (T-09).
 
 ## Verification sources
-Student-provided profile information; `src/script.js`.
+Playwright measurements; docs/evidence/run_checks.js.

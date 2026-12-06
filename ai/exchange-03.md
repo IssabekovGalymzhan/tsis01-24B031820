@@ -3,25 +3,25 @@ id: 3
 date: 2026-12-05
 tool: ChatGPT Codex
 model: GPT-5
-stage: testing
+stage: review
 ---
 ## Prompt summary
-Create acceptance criteria and a test plan for the site.
+Ask what remains for the submission and when the form must be sent.
 
 ## Exact prompt
-"Сам TSIS ещё не выполнен. Осталось создать сайт, заполнить документацию, диаграммы, AI-доказательства, тесты, презентацию, разместить сайт. так начинай"
+"отправить форму. форму когда нужно отправить ? я сам сделаю"
 
 ## Complete response
-The transcript for this exchange must be copied here before final submission. The response created requirements, acceptance criteria and a 12-test CSV plan.
+The full chat text was not saved word for word; the tool outputs were not exported. This is a faithful summary of what the response contained: Codex named the deadline and the form fields and did not submit anything.
 
 ## Output used
-`docs/requirements.csv` and `docs/tests.csv`.
+The submission checklist (deadline 6 December 2026, 23:59 UTC+5; the student submits the form himself).
 
 ## Problems found
-Browser and hosted checks cannot be marked complete before the user performs them.
+Codex also wrote that it had fixed things locally and offered to upload files itself; neither could be verified, and uploading is impossible from that chat.
 
 ## Changes made
-Added six user stories, six acceptance criteria and twelve tests with explicit pending states for unexecuted checks.
+Ignored those claims and re-checked everything myself (exchange 04).
 
 ## Verification sources
-`docs/requirements.csv`, `docs/tests.csv`.
+Course Submission Guide; `submission.json`.

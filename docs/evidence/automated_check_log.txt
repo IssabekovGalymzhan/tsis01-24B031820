@@ -1,0 +1,39 @@
+PASS lang-kk - html lang=kk, h1="Сәлем, мен Галымжанмын. Технология мен тарихқа қызығатын KBTU студентімін."
+PASS lang-ru - html lang=ru, h1="Привет, я Галымжан, студент KBTU. Увлекаюсь технологиями и историей."
+PASS lang-en - html lang=en, h1="Hi, I’m Galymzhan, a KBTU student interested in technology and history."
+PASS lang-texts-differ - h1 differs across kk/ru/en
+PASS i18n-no-empty - 103 data-i18n elements, 0 empty
+PASS section-intro - data-section="intro" count=1
+PASS section-education - data-section="education" count=1
+PASS section-subjects - data-section="subjects" count=1
+PASS section-activities - data-section="activities" count=1
+PASS section-projects - data-section="projects" count=1
+PASS section-plans - data-section="plans" count=1
+PASS section-contact - data-section="contact" count=1
+PASS section-privacy - data-section="privacy" count=1
+PASS nav-anchors - 5 anchors, broken: none
+PASS meta - {"cs":true,"vp":true,"title":"Galymzhan Issabekov | Information Systems student at KBTU","imgNoAlt":0}
+PASS https-only - external: https://github.com/IssabekovGalymzhan ; https://github.com/volor-hue/BIS-Fall-2026-project ; https://github.com/EFysl57/Web-Dev-Project
+PASS github-link - profile link present
+PASS overflow-375-kk - scrollWidth=375
+PASS overflow-375-ru - scrollWidth=375
+PASS overflow-375-en - scrollWidth=375
+PASS overflow-768-kk - scrollWidth=768
+PASS overflow-768-ru - scrollWidth=768
+PASS overflow-768-en - scrollWidth=768
+PASS overflow-1440-kk - scrollWidth=1440
+PASS overflow-1440-ru - scrollWidth=1440
+PASS overflow-1440-en - scrollWidth=1440
+PASS mobile-menu - visible=true, aria-expanded=true
+PASS privacy-text - Privacy: This website contains only information that is safe to make public. No personal data, grades, documents or private photos are published.
+PASS console-errors - none
+PASS content-KBTU - KBTU
+PASS content-Information Systems - Information Systems
+PASS content-History of Kazakhstan - History of Kazakhstan
+PASS content-World History - World History
+PASS content-Witcher - Witcher
+PASS content-Warcraft - Warcraft
+PASS content-Gymnasium - Gymnasium
+PASS content-125 High School - 125 High School
+
+TOTAL 37, FAIL 0

@@ -9,7 +9,7 @@
 
 ## Links
 
-- Website: `https://` (replace with the final InfinityFree HTTPS URL)
+- Website: https://galymzhan24b031820.xo.je
 - GitHub: https://github.com/IssabekovGalymzhan
 - Repository: https://github.com/IssabekovGalymzhan/tsis01-24B031820
 

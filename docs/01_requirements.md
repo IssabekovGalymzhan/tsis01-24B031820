@@ -1,57 +1,45 @@
 # Requirements baseline
 
 ## Target audience
-
-Prospective students, classmates, teachers and early professional contacts who want a concise public introduction to Galymzhan Issabekov.
+Classmates, teachers, university applicants and early professional contacts who want a short public introduction to Galymzhan Issabekov, a third-year Information Systems student at KBTU.
 
 ## User goals
-
 - Understand who Galymzhan is and what he studies.
 - Read the essential content in Kazakh, Russian or English.
-- See his interests and current student project.
-- Open a safe professional link to GitHub.
-- Use the site comfortably on a phone or desktop.
+- See his subjects, courses, interests, projects and plans.
+- Open his public GitHub profile and the repositories of his projects.
+- Use the site on a phone and on a desktop.
 
 ## Scope
-
-The release is a single-page personal website with sections for introduction, education, previous schools, subjects, interests, projects and skills, future plans, contact and privacy. It uses a client-side language dictionary and does not collect personal data.
+One responsive page with sections: intro, education, subjects (with courses), activities (interests), projects, plans, contact and privacy. A client-side dictionary switches the language. The site collects no data.
 
 ## Constraints
-
-- Public information only; no phone number, home address, grades, documents, private photos, passwords or tokens.
-- Required languages: Kazakh (`kk`), Russian (`ru`) and English (`en`).
-- Static HTML, CSS and JavaScript to keep hosting simple.
-- Public deployment must use HTTPS and the free InfinityFree hosting/subdomain required by the course.
-- The repository must remain public and use the prescribed file names.
+- Public information only: no phone, address, grades, documents, private photos, passwords or tokens.
+- Languages: Kazakh (`kk`), Russian (`ru`), English (`en`).
+- Static HTML, CSS and JavaScript; free InfinityFree hosting with HTTPS.
+- Public repository with the prescribed file names.
 
 ## Risks
-
-- Translation could be incomplete or misleading.
-- A public profile could overshare personal information.
-- A broken link or missing asset could make the hosted release incomplete.
-- A mobile layout could overflow at 375 px.
-- AI-generated text could contain unsupported claims.
+- Kazakh text may sound unnatural (AI-generated; no native review yet).
+- Overflowing text on a 375 px screen.
+- Overstating the student's role in team projects.
+- Oversharing personal information.
 
 ## Exclusions
-
-- No authentication, private dashboard or database.
-- No contact form that stores or transmits personal data.
-- No paid hosting or custom domain.
-- No claims about achievements that were not provided by the student.
+- No login, database or contact form.
+- No invented achievements; the student has no significant achievements to list.
+- No extra repositories created only to fill the project list.
 
 ## Backlog and iterations
+Full list: `docs/requirements.csv` (8 FR, 6 NFR, 6 US with 6 AC).
 
 ### Iteration 1 - baseline
-
-1. Create semantic page structure and visual direction.
-2. Add the education, subjects, interests, project and plans content.
-3. Add language dictionary and language buttons.
-4. Add accessibility metadata and required automated-check markers.
+1. Page structure, navigation, language buttons, dictionary.
+2. Education, subjects, interests, plans content.
+3. Test markers and accessibility basics.
 
 ### Iteration 2 - quality and release
-
-1. Review translations and privacy boundaries.
-2. Test navigation, language switching and responsive behavior.
-3. Run a manual test with another person and record defects.
-4. Deploy to HTTPS hosting and update launch evidence.
-
+1. Fix text overflow and rewrite unnatural Kazakh (exchange 05).
+2. Add courses, schools with years, interests, plans and the two team-project cards (exchange 06).
+3. Automated checks and a manual test by another person.
+4. Deployment to InfinityFree and tag v1.0.

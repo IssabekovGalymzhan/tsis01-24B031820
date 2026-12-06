@@ -1,42 +1,28 @@
 # Design
 
 ## Sitemap and wireframes
-
-The website uses one primary page with anchored sections: Intro, Education, Subjects, Interests, Projects, Plans and Contact. The wireframe source is `docs/diagrams/wireframes.md`.
+One page with anchored sections: Intro, Education, Subjects, Interests (activities), Projects, Plans, Contact (with the privacy note). Sources: `docs/diagrams/sitemap.mmd` and `docs/diagrams/wireframes.md`.
 
 ## UML diagrams
-
-Editable Mermaid and PlantUML sources are in `docs/diagrams/`: a sitemap, a use-case diagram and a component diagram.
+`docs/diagrams/use-case.puml` and `docs/diagrams/component.mmd` are the editable sources.
 
 ## Architecture and page structure
-
-The site is a static three-file application:
-
-- `index.html` provides semantic structure, headings, navigation and content markers.
-- `styles.css` provides the visual system and responsive layout.
-- `script.js` provides the translation dictionary, language switching and mobile menu behavior.
-
-Content is kept in the translation dictionary rather than duplicated across separate HTML pages. There is no server-side storage.
+Three static files: `index.html` (semantic structure and markers), `styles.css` (layout, `clamp()` type sizes, overflow rules) and `script.js` (dictionary, `setLanguage()`, mobile menu). All visible text is looked up through `data-i18n` keys; `setLanguage()` also updates `<html lang>`, the page title and the meta description.
 
 ## Navigation
-
-The sticky navigation links to section IDs. A skip link is provided for keyboard users. On mobile, a visible menu button expands the navigation.
+Sticky header with section links, a skip link and, below 860 px, a menu button (`data-testid="menu"`) that opens the links and the language buttons.
 
 ## Language switching
-
-The three buttons have required `data-testid` values. Selecting a language updates all elements marked `data-i18n`, updates `<html lang>` and stores the preference in `localStorage`.
+Buttons `lang-kk`, `lang-ru`, `lang-en` with `aria-pressed`. The choice is saved in `localStorage` inside try/catch, so the site works if storage is blocked.
 
 ## Storage
-
-No personal data is stored. Only the selected language is stored locally in the browser.
+Only the chosen language code is stored in the browser. Nothing is sent anywhere.
 
 ## Design decisions and trade-offs
-
-1. Single-page structure: it reduces navigation complexity and keeps the three translations aligned, but a larger future portfolio may benefit from separate project pages.
-2. Buildless HTML/CSS/JavaScript: it keeps InfinityFree deployment simple and avoids unnecessary packages, but the code does not use a component framework or compile-time type checking.
-3. No contact form: this minimizes privacy and security risk, but visitors must use the public GitHub profile instead of sending a message directly.
+1. Single page: simple and fast, but a large portfolio would need separate pages.
+2. Buildless HTML/CSS/JS: easy upload to InfinityFree, but no type checking or components.
+3. No contact form: lowest privacy risk, but visitors must use GitHub to reach the student.
+4. Text wraps with `overflow-wrap:anywhere`: nothing leaves its frame, but very long words may break in odd places.
 
 ## Reused components
-
-No external components, packages, fonts, photos or icons were reused.
-
+None.
