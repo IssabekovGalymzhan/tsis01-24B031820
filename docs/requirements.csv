@@ -13,6 +13,8 @@ NFR-03,NFR,,"The page uses semantic sections, a skip link, aria-pressed on langu
 NFR-04,NFR,,The public site and all external links use HTTPS and no external assets are loaded,high,2
 NFR-05,NFR,,The site is static HTML/CSS/JavaScript with no backend and no packages,medium,1
 NFR-06,NFR,,All translations are kept in one dictionary in script.js,medium,1
+NFR-07,NFR,,"Privacy: the site publishes no phone, address, grades, documents or private photos and collects no visitor data",high,2
+NFR-08,NFR,,"Usability: every main section is reachable in one click from the header menu, also on a 375 px screen",medium,2
 US-01,US,FR-01,As a visitor I want to switch language so that I can read the site in my preferred language,high,1
 AC-01,AC,US-01,"Given the home page, When I select kk, ru or en, Then the visible text changes and html lang equals the selected code",high,1
 US-02,US,FR-02,As a visitor I want to see education so that I understand the student's background,high,1

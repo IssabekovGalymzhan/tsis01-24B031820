@@ -31,7 +31,7 @@ One responsive page with sections: intro, education, subjects (with courses), ac
 - No extra repositories created only to fill the project list.
 
 ## Backlog and iterations
-Full list: `docs/requirements.csv` (8 FR, 6 NFR, 6 US with 6 AC).
+Full list: `docs/requirements.csv` (8 FR, 8 NFR covering responsiveness, accessibility, security, performance, maintainability, privacy and usability, 6 US with 6 AC).
 
 ### Iteration 1 - baseline
 1. Page structure, navigation, language buttons, dictionary.

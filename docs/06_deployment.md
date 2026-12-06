@@ -18,7 +18,7 @@ https://galymzhan24b031820.xo.je
 `docs/evidence/` holds screenshots of the local render (`preview_*.png`: Kazakh desktop and 375 px, subjects, education, plans). `t12_*.png` are phone screenshots of the hosted site taken by the tester.
 
 ## Checks on hosted site
-- The File Manager showed the same file sizes as the local files after upload.
+- After the final upload (6 December 2026, 15:52 local time) the InfinityFree File Manager showed `index.html` 15.69 KB, `script.js` 22.79 KB and `styles.css` 11.72 KB, which match, at the 0.01 KB precision the File Manager shows, the sizes of `src/index.html` (16065 bytes), `src/script.js` (23338 bytes) and `src/styles.css` (12006 bytes).
 - The student opened the hosted site over HTTPS and on a phone and saw the page in the three languages.
 - The tester Adilkhan used the site on 6 December 2026 at 15:57 (T-12).
 - The automated script was run on the local copy of the same source, not on the hosted URL, because the sandbox cannot pass the host's bot protection.

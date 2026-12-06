@@ -3,10 +3,10 @@ id: 6
 date: 2026-12-06
 tool: Claude (claude.ai, Claude Code harness)
 model: claude-sonnet-5-5
-stage: implementation
+stage: refactoring
 ---
 ## Prompt summary
-Make the site less generic using only real facts: courses, schools with years, interests, plans, real team projects.
+Restructure and rewrite the site content so it is less generic, using only real facts: courses, schools with years, interests, plans, real team projects.
 
 ## Exact prompt
 "по типу ведьмака 3 , dark fantasy , warcraft 3 , новости про технологию политику и тд , годы обучение : 2013-2017 №65-гимназия , 2017-2023 №8-гимназия , 2023-2024 частная школа "125 High School" , ну для себя решил выбрать бэкенд но еще не углублился до конца, существенных достижений нету"

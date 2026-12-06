@@ -32,14 +32,14 @@
 
 ```text
 +---------------------+
-| GI Name        menu  |
+| GI Name        menu  |  (menu: links + KK RU EN)
 +---------------------+
 | Headline             |
 | Intro text           |
 | Buttons              |
 | Profile card         |
 | Education cards      |
-| Subjects quote       |
+| Subjects + courses   |
 | Interests cards      |
 | Project card         |
 | Plans                |

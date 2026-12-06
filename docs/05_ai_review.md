@@ -15,6 +15,7 @@ Codex received the assignment text, the course template and the student's profil
 | R-06 | Add Cyrillic-capable fonts to the PDFs and rebuild them from the Markdown and CSV sources (Claude) | accepted | Original PDFs showed squares | `submission/01_Report.pdf`, `submission/03_AI_Evidence.pdf` |
 | R-07 | Create extra public repositories (for example a history timeline) to lengthen the project list | rejected | Would be padding with work that was not done | `src/index.html` links only the three real projects |
 | R-08 | Codex claim that files were fixed and uploaded for the student | rejected | Could not be verified and Codex cannot upload to InfinityFree | exchange 03, file sizes checked in File Manager |
+| R-09 | Audit finding: the exchange stages lack testing and refactoring, and the NFRs lack privacy and usability (Claude) | accepted | Both are real gaps against the template; stages were relabelled to match the real content and two NFRs were added | `ai/exchange-08.md`, `docs/requirements.csv` |
 
 ## Where AI was wrong
 Codex wrote placeholders and unverifiable statements; both AIs can produce wording the student cannot check, especially Kazakh. I verified behaviour by running the browser checks and by reading the result myself.

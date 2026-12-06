@@ -3,10 +3,10 @@ id: 7
 date: 2026-12-06
 tool: Claude (claude.ai, Claude Code harness)
 model: claude-sonnet-5-5
-stage: documentation
+stage: testing
 ---
 ## Prompt summary
-Write all remaining TSIS documents and files, using real facts only.
+Run the automated tests and write the test table and all remaining TSIS documents, using real facts only.
 
 ## Exact prompt
 "друг Адильхан 6 декабря 15:57 , он протестировал три действия: ... замечаний не было ; не было ; сам напишешь (the middle of the message listed the three actions; they are quoted in docs/04_testing.md)"
